@@ -1,0 +1,166 @@
+/* PKA No Oficial Wiki — seasonal Christmas theme.
+   Loaded only during December 12 through January 18 by seasonal-theme.js. The normal stylesheet remains untouched. */
+:root.theme-christmas{
+  --bg:#071e24;
+  --panel:#12332e;
+  --panel2:#20443a;
+  --text:#fff8e9;
+  --muted:#c7ded7;
+  --accent:#8ee3b1;
+  --accent2:#f4c66b;
+  --line:#507c68;
+  --danger:#ff6b6b;
+  --shadow:0 18px 55px rgba(0,0,0,.46);
+}
+html.theme-christmas body{
+  position:relative;
+  isolation:isolate;
+  background:#081f28;
+  color:var(--text);
+}
+html.theme-christmas body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-2;
+  pointer-events:none;
+  background-image:url('christmas-background.webp?v=20261208-final');
+  background-position:center top;
+  background-repeat:no-repeat;
+  background-size:cover;
+  filter:saturate(.82) brightness(.48);
+  transform:translateZ(0);
+}
+html.theme-christmas body::after{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  background:
+    radial-gradient(circle at 18% 8%,rgba(64,89,104,.18),transparent 34%),
+    radial-gradient(circle at 82% 12%,rgba(255,126,30,.12),transparent 30%),
+    linear-gradient(180deg,rgba(2,6,7,.48),rgba(3,8,9,.72) 46%,rgba(2,6,7,.82));
+}
+html.theme-christmas .topbar{
+  background:linear-gradient(90deg,rgba(7,13,15,.94),rgba(15,21,25,.92),rgba(7,13,15,.94));
+  border-bottom-color:rgba(103,157,153,.25);
+  box-shadow:0 8px 28px rgba(0,0,0,.25);
+}
+html.theme-christmas .shell{position:relative}
+html.theme-christmas main>.section,
+html.theme-christmas main>.pageHead,
+html.theme-christmas .hero{background:transparent}
+html.theme-christmas .card,
+html.theme-christmas .guideCard,
+html.theme-christmas .infoPanel,
+html.theme-christmas .faqItem,
+html.theme-christmas .toc,
+html.theme-christmas .step,
+html.theme-christmas .dashPanel,
+html.theme-christmas .wikiAiPanel,
+html.theme-christmas .suggestionPanel,
+html.theme-christmas .gymDungeonCard,
+html.theme-christmas .gymAccordion{
+  background:linear-gradient(155deg,rgba(14,25,26,.94),rgba(5,16,16,.94));
+  border-color:rgba(93,142,132,.34);
+  box-shadow:0 12px 34px rgba(0,0,0,.28);
+  backdrop-filter:blur(8px);
+}
+html.theme-christmas .card:hover,
+html.theme-christmas .guideCard:hover{
+  border-color:rgba(255,155,52,.6);
+  box-shadow:0 15px 38px rgba(40,50,61,.35);
+}
+html.theme-christmas .eyebrow{
+  border-color:rgba(255,159,50,.42);
+  background:rgba(62,83,93,.24);
+  color:#ffe3a3;
+}
+html.theme-christmas .gradient{
+  background:linear-gradient(90deg,#fff0d8,#f6ca75,#a6e6c2);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+html.theme-christmas a{color:#b6f3d0}
+html.theme-christmas a:hover{color:#ffdc91}
+html.theme-christmas .navlinks a:hover,
+html.theme-christmas .navlinks a.active,
+html.theme-christmas .quickLinks a:hover{
+  background:rgba(56,78,83,.38);
+}
+html.theme-christmas .brandmark{filter:drop-shadow(0 0 10px rgba(106,160,153,.28))}
+html.theme-christmas .notice,
+html.theme-christmas .callout.warn{
+  background:linear-gradient(100deg,rgba(255,136,31,.13),rgba(63,84,90,.18));
+  border-color:rgba(255,159,50,.38);
+}
+html.theme-christmas .callout.good{background:rgba(63,84,90,.18);border-color:rgba(104,159,146,.38)}
+html.theme-christmas .badge,
+html.theme-christmas .pill,
+html.theme-christmas .quickLinks a,
+html.theme-christmas .toc a,
+html.theme-christmas .linkBtn{
+  background:rgba(25,39,42,.9);
+  border-color:rgba(92,139,130,.35);
+  color:#f3f8e9;
+}
+html.theme-christmas .tableWrap{background:rgba(5,15,15,.93);border-color:rgba(88,131,126,.32)}
+html.theme-christmas th{background:#204438;border-bottom-color:#507c68;color:#fff8e9}
+html.theme-christmas td{border-bottom-color:#345b50}
+html.theme-christmas tr:hover td{background:rgba(41,58,61,.34)}
+html.theme-christmas .searchbar input,
+html.theme-christmas .tableSearch,
+html.theme-christmas .suggestionForm input,
+html.theme-christmas .suggestionForm select,
+html.theme-christmas .suggestionForm textarea{
+  background:rgba(6,15,16,.94);
+  border-color:rgba(90,135,129,.42);
+}
+html.theme-christmas .searchbar input:focus,
+html.theme-christmas .tableSearch:focus{border-color:#a5eac0;box-shadow:0 0 0 3px rgba(101,148,143,.12),var(--shadow)}
+html.theme-christmas .searchResults{background:#102e2b;border-color:#507c68}
+html.theme-christmas .searchItem{border-bottom-color:#345b50}
+html.theme-christmas .searchItem:hover{background:#23483c}
+html.theme-christmas .stat{background:rgba(12,22,23,.9);border-color:rgba(88,131,125,.35)}
+html.theme-christmas .footer{background:rgba(3,8,9,.78);border-top-color:rgba(88,131,125,.28);backdrop-filter:blur(8px)}
+html.theme-christmas .languageSwitcher select{background-color:rgba(12,21,22,.92);border-color:rgba(95,141,133,.38)}
+html.theme-christmas .menuBtn,
+html.theme-christmas button{accent-color:#8ee3b1}
+@media(max-width:930px){
+  html.theme-christmas .navlinks{background:rgba(6,13,14,.98);border-bottom-color:#507c68}
+}
+@media(max-width:700px){
+  html.theme-christmas body::before{background-position:42% top;filter:saturate(.75) brightness(.40)}
+  html.theme-christmas body::after{background:linear-gradient(180deg,rgba(2,6,7,.58),rgba(3,8,9,.78) 42%,rgba(2,6,7,.88))}
+}
+@media(prefers-reduced-transparency:reduce){
+  html.theme-christmas .card,html.theme-christmas .guideCard,html.theme-christmas .infoPanel,html.theme-christmas .toc{backdrop-filter:none}
+}
+
+html.theme-christmas body::before{filter:saturate(1.05) brightness(.85);background-position:center bottom;}
+html.theme-christmas body::after{background:linear-gradient(180deg,rgba(5,24,29,.25),rgba(5,24,29,.48) 55%,rgba(5,24,29,.28));}
+html.theme-christmas .topbar{background:linear-gradient(90deg,#123c30,#214b3a,#672b35);border-bottom:2px solid #d9b76d;}
+html.theme-christmas .homeAnnouncement{background:linear-gradient(135deg,#174638,#18353b 60%,#602c38);border-color:#d9b76d;}
+html.theme-christmas .announcementInfoCard{background:#12332e;border-color:#648c73;}
+html.theme-christmas .announcementLabel{color:#ffe4a6;}
+html.theme-christmas .footer{background:#102e2b;border-color:#b99a59;}
+html.theme-christmas .card,html.theme-christmas .guideCard{border-top-color:#c7a65e;}
+html.theme-christmas .menuBtn,html.theme-christmas .linkBtn{border-color:#a88e55;}
+@media(max-width:700px){html.theme-christmas body::before{background-position:center bottom;filter:brightness(.65)}html.theme-christmas body::after{background:rgba(5,24,29,.48)}}
+
+/* Winter illustration and readable foreground surfaces */
+:root.theme-christmas{--bg:#081728;--panel:#102439;--panel2:#19334b;--text:#f5f8ff;--muted:#c8d7e9;--accent:#a9e9dc;--accent2:#ffe0a0;--line:#52718a}
+html.theme-christmas body::before{filter:none;background-position:center center;background-size:cover}
+html.theme-christmas body::after{background:linear-gradient(90deg,rgba(5,15,32,.38),rgba(5,15,32,.69) 30%,rgba(5,15,32,.69) 70%,rgba(5,15,32,.38))}
+html.theme-christmas .topbar,html.theme-christmas .megaMenuPanel{background:#102439;border-color:#c4a66b}
+html.theme-christmas .card,html.theme-christmas .guideCard,html.theme-christmas .infoPanel,html.theme-christmas .tableWrap,html.theme-christmas .announcementInfoCard{background:rgba(12,29,47,.94);border-color:#52718a}
+html.theme-christmas .homeAnnouncement{background:linear-gradient(135deg,#163b45,#14283e 65%,#30435b);border-color:#c4a66b}
+html.theme-christmas .hero p,html.theme-christmas .sectionTitle p{color:#e5efff}
+html.theme-christmas .hero>.shell,html.theme-christmas .sectionTitle,html.theme-christmas .pageHead{background:rgba(8,22,39,.88);border-radius:16px;padding:18px 22px}
+html.theme-christmas .footer{background:#102439}
+html.theme-christmas th{background:#19334b;color:#fff}
+html.theme-christmas input,html.theme-christmas select,html.theme-christmas textarea{color:#f5f8ff;background-color:#102439;border-color:#52718a;color-scheme:dark}
+html.theme-christmas input::placeholder,html.theme-christmas textarea::placeholder{color:#c8d7e9;opacity:1}
+html.theme-christmas a:focus-visible,html.theme-christmas button:focus-visible{outline:2px solid #ffe0a0;outline-offset:3px}
+@media(max-width:700px){html.theme-christmas body::before{background-position:center center;filter:none}html.theme-christmas body::after{background:rgba(5,15,32,.72)}}

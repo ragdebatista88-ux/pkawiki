@@ -2,105 +2,101 @@
   {
     "activo": true,
     "tipo": "informativo",
-    "etiqueta": "Próximamente · Nuevos talentos",
-    "etiquetaPt": "Em breve · Novos talentos",
-    "fecha": "Anuncio oficial",
-    "fechaPt": "Anúncio oficial",
-    "titulo": "✨ Nuevos talentos: progresión elemental por tiers",
-    "tituloPt": "✨ Novos talentos: progressão elemental por tiers",
-    "texto": "Cada elemento tendrá su propia progresión. Para avanzar deberás completar los talentos anteriores de esa categoría, alcanzar el nivel y pagar el desbloqueo; los materiales siguen siendo necesarios.",
-    "textoPt": "Cada elemento terá sua própria progressão. Para avançar, será necessário concluir os talentos anteriores da categoria, atingir o nível e pagar o desbloqueio; os materiais continuam necessários.",
+    "etiqueta": "Próximamente · Navidad",
+    "etiquetaPt": "Em breve · Natal",
+    "fecha": "15/12/2026 – 17/01/2027 · 23:59",
+    "fechaPt": "15/12/2026 – 17/01/2027 · 23:59",
+    "titulo": "🎄 Evento de Navidad",
+    "tituloPt": "🎄 Evento de Natal",
+    "texto": "Tras escuchar los comentarios sobre Halloween, el equipo prepara cambios para Navidad. El evento durará aproximadamente 30 días.",
+    "textoPt": "Após ouvir os comentários sobre o Halloween, a equipe prepara mudanças para o Natal. O evento durará cerca de 30 dias.",
     "bloques": [
       {
-        "icono": "🌱",
-        "titulo": "Tier 1: base para Hoenn",
-        "tituloPt": "Tier 1: base para Hoenn",
-        "estado": "Nivel 350",
-        "estadoPt": "Nível 350",
-        "texto": "Todos los requisitos de nivel del árbol inicial se alcanzan a nivel 350. Una categoría completa suma +29% de daño elemental y +13% de defensa.",
-        "textoPt": "Todos os requisitos de nível da árvore inicial podem ser cumpridos no nível 350. Uma categoria completa soma +29% de dano elemental e +13% de defesa."
+        "icono": "🎁",
+        "titulo": "Outfit gratuito",
+        "tituloPt": "Outfit gratuito",
+        "estado": "Quest",
+        "estadoPt": "Quest",
+        "texto": "Una Quest del evento otorgará un Outfit gratuito.",
+        "textoPt": "Uma Quest do evento concederá um Outfit gratuito."
       },
       {
-        "icono": "🎯",
-        "titulo": "Tier 2: captura y Shiny",
-        "tituloPt": "Tier 2: captura e Shiny",
-        "estado": "Nivel 450 · 50kk",
-        "estadoPt": "Nível 450 · 50kk",
-        "texto": "12 talentos por elemento: mejoras de captura, Critical Catch y +10% de bonus Shiny Charm en respawns del elemento. Materiales de hunts Primal T1 Shiny.",
-        "textoPt": "12 talentos por elemento: melhorias de captura, Critical Catch e +10% de bônus Shiny Charm em respawns do elemento. Materiais de hunts Primal T1 Shiny."
-      },
-      {
-        "icono": "⚔️",
-        "titulo": "Tier 3: especialización de combate",
-        "tituloPt": "Tier 3: especialização de combate",
-        "estado": "Nivel 500 · 200kk",
-        "estadoPt": "Nível 500 · 200kk",
-        "texto": "17 talentos: críticos, precisión, evasión y resistencia crítica. Los bonos ofensivos se aplican contra el tipo del enemigo; los defensivos, según el tipo del ataque recibido. Materiales Ultra Rare Shiny.",
-        "textoPt": "17 talentos: críticos, precisão, evasão e resistência crítica. Bônus ofensivos dependem do tipo do inimigo; defensivos, do tipo do golpe recebido. Materiais Ultra Rare Shiny."
-      },
-      {
-        "icono": "🏆",
-        "titulo": "Tier 4: Merit y Boost +80",
-        "tituloPt": "Tier 4: Merit e Boost +80",
-        "estado": "Nivel 550 · 400kk",
-        "estadoPt": "Nível 550 · 400kk",
-        "texto": "8 talentos: progreso del Merit final, captura con Premier/Alliance Ball y límite de boost +75/+80. Materiales Legend Shiny.",
-        "textoPt": "8 talentos: progresso do Merit final, captura com Premier/Alliance Ball e limite de boost +75/+80. Materiais Legend Shiny."
+        "icono": "❄️",
+        "titulo": "Shiny Giant Jynx",
+        "tituloPt": "Shiny Giant Jynx",
+        "estado": "Una vez al día",
+        "estadoPt": "Uma vez por dia",
+        "texto": "Desafío individual en el Trade Center con recompensas. No habrá Global Boss Mamoswine.",
+        "textoPt": "Desafio individual no Trade Center com recompensas. Não haverá Global Boss Mamoswine."
       }
     ],
-    "cierre": "Cada tier desbloqueado otorga +1% de daño elemental y +1% de defensa acumulables. Del Tier 2 al 4 cuesta 650kk por categoría, sin contar materiales.",
-    "cierrePt": "Cada tier desbloqueado concede +1% de dano elemental e +1% de defesa acumuláveis. Do Tier 2 ao 4 custa 650kk por categoria, sem contar materiais."
+    "cierre": "Anuncio preliminar: los detalles completos se publicarán más adelante.",
+    "cierrePt": "Anúncio preliminar: os detalhes completos serão publicados posteriormente."
   },
   {
     "activo": true,
     "tipo": "informativo",
-    "etiqueta": "Aclaraciones oficiales · Talentos",
-    "etiquetaPt": "Esclarecimentos oficiais · Talentos",
-    "fecha": "Próximos cambios",
-    "fechaPt": "Próximas mudanças",
-    "titulo": "📣 Cómo funcionarán los bonos y Shiny Charm",
-    "tituloPt": "📣 Como funcionarão os bônus e Shiny Charm",
-    "texto": "El equipo aclaró la aplicación de los talentos de Tier 3 y el futuro ajuste del bonus de TV Cam.",
-    "textoPt": "A equipe esclareceu a aplicação dos talentos do Tier 3 e o futuro ajuste do bônus da TV Cam.",
+    "etiqueta": "Navidad · Combate",
+    "etiquetaPt": "Natal · Combate",
+    "fecha": "Anuncio preliminar",
+    "fechaPt": "Anúncio preliminar",
+    "titulo": "⚔️ Una nueva experiencia de combate",
+    "tituloPt": "⚔️ Uma nova experiência de combate",
+    "texto": "El Global Boss Misdreavus provocó LAG y obligaba a los jugadores a ajustarse a horarios para optar a sus buffs. El nuevo desafío será completamente individual.",
+    "textoPt": "O Global Boss Misdreavus causou LAG e obrigava os jogadores a seguir horários para ter chance de obter seus buffs. O novo desafio será totalmente individual.",
     "bloques": [
       {
-        "icono": "🎯",
-        "titulo": "Ofensiva del Tier 3",
-        "tituloPt": "Ofensiva do Tier 3",
-        "estado": "Tipo del objetivo",
-        "estadoPt": "Tipo do alvo",
-        "texto": "Hasta +5 puntos de crítico y +10% de daño crítico contra Pokémon del elemento elegido, sin importar el elemento del golpe.",
-        "textoPt": "Até +5 pontos de crítico e +10% de dano crítico contra Pokémon do elemento escolhido, independentemente do elemento do golpe."
+        "icono": "🧊",
+        "titulo": "Batalla individual",
+        "tituloPt": "Batalha individual",
+        "estado": "Trade Center",
+        "estadoPt": "Trade Center",
+        "texto": "Podrás desafiar a Shiny Giant Jynx una vez al día y obtener sus recompensas.",
+        "textoPt": "Você poderá desafiar Shiny Giant Jynx uma vez por dia e obter suas recompensas."
       },
       {
-        "icono": "🛡️",
-        "titulo": "Defensa del Tier 3",
-        "tituloPt": "Defesa do Tier 3",
-        "estado": "Tipo del ataque recibido",
-        "estadoPt": "Tipo do golpe recebido",
-        "texto": "Hasta +5% de evasión y 30 puntos de resistencia crítica contra ataques del elemento elegido; no depende del tipo de tu Pokémon.",
-        "textoPt": "Até +5% de evasão e 30 pontos de resistência crítica contra golpes do elemento escolhido; não depende do tipo do seu Pokémon."
+        "icono": "💨",
+        "titulo": "Movimiento de Pokémon",
+        "tituloPt": "Movimentação dos Pokémon",
+        "estado": "Nueva mecánica",
+        "estadoPt": "Nova mecânica",
+        "texto": "Durante esta batalla, el movimiento será diferente: mayor libertad, esquiva de mecánicas y tiempo de reacción. Es un paso importante para futuros contenidos.",
+        "textoPt": "Durante essa batalha, a movimentação será diferente: maior liberdade, esquiva de mecânicas e tempo de reação. É um passo importante para determinados conteúdos."
+      }
+    ]
+  },
+  {
+    "activo": true,
+    "tipo": "informativo",
+    "etiqueta": "Próximamente · Nuevo contenido",
+    "etiquetaPt": "Em breve · Novo conteúdo",
+    "fecha": "22/12/2026",
+    "fechaPt": "22/12/2026",
+    "titulo": "⚔️ Instituto Genesis",
+    "tituloPt": "⚔️ Instituto Gênesis",
+    "texto": "Un nuevo lugar de PokéAlliance enfocado en batallas contra bosses, inicialmente todas individuales.",
+    "textoPt": "Um novo local do PokéAlliance focado em boss battles, inicialmente todas solo.",
+    "bloques": [
+      {
+        "icono": "⚔️",
+        "titulo": "Boss battles individuales",
+        "tituloPt": "Boss battles solo",
+        "estado": "Lanzamiento",
+        "estadoPt": "Lançamento",
+        "texto": "No tendrás que enfrentar a todos los bosses cada vez. Podrás elegir los que más te gusten por sus mecánicas o recompensas.",
+        "textoPt": "Não será necessário batalhar com todos os bosses todas as vezes. Você poderá escolher os que mais lhe agradam, seja por mecânica ou rewards."
       },
       {
-        "icono": "📺",
-        "titulo": "TV Cam: reducción gradual",
-        "tituloPt": "TV Cam: redução gradual",
-        "estado": "No baja a 5% de golpe",
-        "estadoPt": "Não cai para 5% de uma vez",
-        "texto": "El bonus Shiny Charm de TV Cam se reducirá por etapas hasta su valor previsto, no directamente a 5% en este parche.",
-        "textoPt": "O bônus Shiny Charm da TV Cam será reduzido por etapas até o valor previsto, não diretamente para 5% neste patch."
-      },
-      {
-        "icono": "✨",
-        "titulo": "Más fuentes de Shiny Charm",
-        "tituloPt": "Mais fontes de Shiny Charm",
-        "estado": "Novedades pendientes",
-        "estadoPt": "Novidades por vir",
-        "texto": "Se anunciarán otras formas de obtener Shiny Charm, además de los nuevos talentos.",
-        "textoPt": "Serão anunciadas outras formas de obter Shiny Charm, além dos novos talentos."
+        "icono": "👥",
+        "titulo": "Dúo y grupo",
+        "tituloPt": "Duo e grupo",
+        "estado": "Posibilidad futura",
+        "estadoPt": "Possibilidade futura",
+        "texto": "Después del lanzamiento, el equipo podrá desarrollar bosses en dúo o grupo si la comunidad lo desea.",
+        "textoPt": "Após o lançamento, a equipe poderá desenvolver bosses em duo ou grupo, caso seja da vontade da comunidade."
       }
     ],
-    "cierre": "Los valores, costos y niveles anunciados para Tier 3 no cambian; solo se aclaró a qué objetivo se aplican los bonos.",
-    "cierrePt": "Valores, custos e níveis anunciados para o Tier 3 não mudam; apenas foi esclarecido a quais alvos os bônus se aplicam."
+    "cierre": "Lanzamiento: 22 de diciembre de 2026.",
+    "cierrePt": "Lançamento: 22 de dezembro de 2026."
   }
 ]

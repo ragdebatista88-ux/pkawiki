@@ -1,5 +1,85 @@
 [
   {
+    "fecha": "8 de diciembre de 2026",
+    "secciones": [
+      {
+        "titulo": "TV Camera",
+        "cambios": [
+          "La CAM mantendrá el bono de 105% hasta enero de 2027 para dar más tiempo a la comunidad de progresar en talentos.",
+          "Durante este período no se aplicará el bono de 2% por nivel de Hazard."
+        ]
+      },
+      {
+        "titulo": "Cambios generales",
+        "cambios": [
+          "Cambios visuales en montañas, árboles y algunas plantas para adaptarlos al nuevo escenario en desarrollo.",
+          "Se añadieron ingredientes a las recetas de Boost que caen de Vespiquen, Yanmega, Garchomp, Conkeldurr, Gallade, Lucario, Staraptor, Mismagius, Abomasnow, Leafeon, Rhyperior, Garbodor, Metang, Bastiodon, Kabutops, Omastar, Rampardos y Sudowoodo.",
+          "X-Lucky y otros bonos de loot influyen directamente en el drop de Sealeds.",
+          "La energía del jugador comienza pausada después de cada Shutdown.",
+          "Los talentos que pedían ítems de Blissey ahora piden ítems de Kangaskhan (aclaración del administrador).",
+          "Los números de objetos apilados tienen mayor contraste y legibilidad.",
+          "La descripción de Helds tiene más espacio para mostrar el efecto completo.",
+          "Al usar Look se puede rastrear o visualizar una entrada de las Dens de Arcane Shard.",
+          "Cada tier de talentos muestra sus requisitos, el bono de la etapa y el total acumulado.",
+          "Las medallas bloqueadas muestran los efectos de Bronze; el bono o penalización de velocidad del personaje se muestra completo.",
+          "Se pueden consultar las recompensas de logros antes de completarlos.",
+          "Task Tracker muestra el nombre de la Linked Task y el progreso restante.",
+          "Los atajos Canales (Ctrl+O) y Opciones (Ctrl+U) se pueden personalizar en Ventanas Generales. La lista de perfiles indica el activo y el selector muestra «Chat desactivado» completo.",
+          "El minimapa identifica la instancia y permite mostrar u ocultar pilares; se amplió la leyenda para evitar recortes en textos traducidos.",
+          "Mejoras visuales en la ventana de Ditto Memory.",
+          "Corregido el botón de Ayuda de Game Pass, que no funcionaba ni mostraba la información correcta.",
+          "En Gráficos se puede elegir mostrar en combate los nombres de ataques y números de daño, solo números o solo nombres.",
+          "Los Pokémon Mythic admiten estrellas en Star Ascension, con 25% de daño adicional por estrella. Cada etapa cuesta el doble de la equivalente en Legendary."
+        ]
+      },
+      {
+        "titulo": "Market",
+        "cambios": [
+          "Se pueden marcar objetos como favoritos y consultar sus ofertas en una categoría propia. Los favoritos persisten al reabrir el cliente.",
+          "En solicitudes de compra, la categoría Todos reúne los objetos en orden alfabético; se conservan la búsqueda y la categoría seleccionada al abrir la solicitud.",
+          "Mis Transacciones muestra dinero reservado, solicitudes abiertas y anuncios utilizados del límite.",
+          "El historial permite cargar negociaciones anteriores sin perder la posición. Al inspeccionar un objeto se muestran, cuando existan, precio medio, mínimo, máximo y número de negociaciones de los últimos 30 días.",
+          "En la ventana de venta, el límite de cantidad aparece dentro de la tarjeta del objeto."
+        ]
+      },
+      {
+        "titulo": "Analyzer",
+        "cambios": [
+          "La pestaña Daño separa el daño causado y recibido por Pokémon. Loot permite ordenar objetos y definir un precio unitario o usar el precio del NPC; este valor afecta directamente al resultado del Analyzer.",
+          "Ambas búsquedas tienen lupa y campos más visibles."
+        ]
+      },
+      {
+        "titulo": "Action Bar",
+        "cambios": [
+          "Se puede elegir el perfil predeterminado para el mapa y Primal sin entrar en la hunt; ambos pueden usar el mismo perfil. Se pueden crear perfiles vacíos, copiar o eliminar perfiles existentes y alternar con las flechas de la barra."
+        ]
+      },
+      {
+        "titulo": "Correcciones de errores",
+        "cambios": [
+          "Corregido un problema que permitía a un miembro expulsado volver automáticamente a la guild.",
+          "El historial de Guild permite consultar registros anteriores por páginas.",
+          "Corregida la alineación de contadores y botones de Brokes.",
+          "Corregido un error por el que Shiny Charizard usaba otra versión de Fireball en la hunt.",
+          "Corregido el drop de Medal Box y Sealeds en versiones Primal de hunts Tier 4 o inferiores, como Hitmontop, Hitmonlee y Hitmonchan.",
+          "Corregida la posición del nombre de Shiny Tangrowth.",
+          "Corregido un error que permitía teletransportar Pokémon sobre el agua con Blaze Kick, Force Palm y Mach Punch.",
+          "Corregida la cantidad de objetos obtenidos en Primal Metang.",
+          "Corregida la experiencia de la hunt Primal Relicanth.",
+          "Corregidas las imágenes ausentes de Shiny Druddigon y Druddigon en la Pokébar."
+        ]
+      },
+      {
+        "titulo": "Balanceo",
+        "cambios": [
+          "Shiny Machamp: remake visual completo y nuevos ataques sin modificar el daño total. Se elimina Submission, se añade Focus Blast adaptado y Dynamic Punch pasa a su versión adaptada.",
+          "Petal Blizzard: el retraso del daño se fija en 1.4 s; antes variaba entre 1.4 y 1.8 s."
+        ]
+      }
+    ]
+  },
+  {
     "fecha": "22 de noviembre de 2026",
     "secciones": [
       {

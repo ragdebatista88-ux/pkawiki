@@ -1,5 +1,41 @@
 [
   {
+    "fecha": "15 de diciembre de 2026",
+    "secciones": [
+      {
+        "titulo": "Cambios generales",
+        "cambios": [
+          "Nuevos outfits en Diamond Shop: Doflamingo, Viola, Ratmaster, Ratqueen, Denji y Makima.",
+          "Nuevo Dummy personalizado e individual en Training Room; haz clic en el nuevo icono al entrar.",
+          "Market ya no muestra los apodos de Pokémon.",
+          "Mejoradas las descripciones de diversos talentos.",
+          "Ride disponible en Victreebel, Shiny Victreebel, Nidoqueen y Shiny Nidoqueen.",
+          "Nuevos remakes presentados en spotlight.",
+          "Eliminado el límite de instancias de Mega Houndoom en Moomoo Farm.",
+          "Añadido teleport foil a la entrada de Mismagius Primal.",
+          "Primal Tyranitar admite tres jugadores simultáneos."
+        ]
+      },
+      {
+        "titulo": "Correcciones de errores",
+        "cambios": [
+          "Corregida la eliminación de registros de transacciones del Market cuando uno de los participantes migraba de servidor.",
+          "Corregida la consulta con filtros del historial del Market.",
+          "Corregidos microcongelamientos nocturnos."
+        ]
+      },
+      {
+        "titulo": "Balanceo",
+        "cambios": [
+          "Pinsir salvaje ya no usa Bind.",
+          "Fairy Aura añadida a varios Pokémon Fairy: daño 2x en hunts con elemento Dragón, antes 1.5x (Garchomp, Dragonite, etc.).",
+          "Hunts primales pasan de 5 a 6 lures: Mightyena, Swampert y Flygon ya adaptadas.",
+          "Cambios de habilidades de Shiny Manectric sin alterar daño ni balance."
+        ]
+      }
+    ]
+  },
+  {
     "fecha": "8 de diciembre de 2026",
     "secciones": [
       {

@@ -1,14 +1,14 @@
 {
   "sistema-star.0001.2d1d0b41": "Star Ascension | PKA No Oficial Wiki",
-  "sistema-star.0002.4ed160e9": "Mejora permanente de daño mediante Stars. Aquí encontrarás los bonos, costos base correctos, las tres modalidades de pago y acceso directo a la calculadora.",
-  "sistema-star.0003.8415dc91": "Formas de pago",
+  "sistema-star.0002.4ed160e9": "Mejora permanente de daño mediante Stars. Consulta las reglas de compatibilidad y la modalidad única vigente desde el 22/12/2026.",
+  "sistema-star.0003.8415dc91": "Forma de pago",
   "sistema-star.0004.41aac934": "Paso a paso",
   "sistema-star.0005.0b4acf77": "¿Quieres saber cuánto gastarás?",
-  "sistema-star.0006.fcd8ecea": "Selecciona tu Pokémon o tier, Star actual, objetivo y modalidad de pago.",
+  "sistema-star.0006.fcd8ecea": "Selecciona tu Pokémon o tier, Star actual y objetivo.",
   "sistema-star.0007.44f6ce06": "Abrir calculadora de Stars →",
   "sistema-star.0008.559ef397": "Éxito garantizado:",
   "sistema-star.0009.2081c2f9": "la ascensión descrita tiene 100% de éxito. El Pokémon usado como material y su Poké Ball se consumen.",
-  "sistema-star.0010.c3a7dcdf": "El Pokémon principal y el material deben ser de la misma especie, mismo tier y misma cantidad actual de Stars. Aplica a T3, T2, T1, Super Rare, Ultra Rare y Legendary.",
+  "sistema-star.0010.c3a7dcdf": "El material debe tener la misma cantidad de Stars. Desde Tier 1, puede ser de otra especie del mismo tier; T2 y T3 conservan el requisito de misma especie. Un Mega requiere otro Mega compatible. No puedes utilizar Pokémon normales para ascender Shinies. Ejemplo: Torterra no sirve para Shiny Blastoise.",
   "sistema-star.0011.c85d558b": "Bono de daño por Star",
   "sistema-star.0012.671ceb31": "por Star · +10% a 5★",
   "sistema-star.0013.0de4e1af": "por Star · +20% a 5★",
@@ -35,9 +35,9 @@
   "sistema-star.0034.dd1d05de": "Separa la Poké Ball principal.",
   "sistema-star.0035.29f7d9c4": "Deja el Pokémon material compatible en el Depot.",
   "sistema-star.0036.09bc1059": "Selecciona ambos en la máquina.",
-  "sistema-star.0037.685006a2": "Elige una de las tres modalidades de pago.",
-  "sistema-star.0038.032d1988": "Verifica especie, tier, Stars y costo.",
+  "sistema-star.0037.685006a2": "Revisa la modalidad única de pago (equivalente a la anterior de KK).",
+  "sistema-star.0038.032d1988": "Verifica tier, compatibilidad, Stars y costo.",
   "sistema-star.0039.1303b1b1": "Confirma la ascensión.",
-  "sistema-star.0040.cfb7d5d2": "Star vs. Mega:",
-  "sistema-star.0041.c8783c25": "un Pokémon con Stars no puede recibir Mega Stone. Son rutas incompatibles; decide el destino de la Poké Ball antes de invertir."
+  "sistema-star.0040.cfb7d5d2": "Mega y Stars:",
+  "sistema-star.0041.c8783c25": "los Mega pueden usar otros Mega compatibles como material; no pueden usar Pokémon que no sean Mega. No supongas que un Pokémon ya estrellado puede megaevolucionar."
 }

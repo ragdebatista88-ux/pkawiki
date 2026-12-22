@@ -1,37 +1,41 @@
 (()=>{
 const D=window.PKA_DATA||{};
 const STAR={
- 'T3':{base:4,pct:2},'T2':{base:6,pct:4},'T1':{base:12,pct:6},
- 'Super Rare':{base:16,pct:8},'Ultra Rare':{base:24,pct:10},'Legendary':{base:48,pct:15}
+ 'T3':{dd:2,kk:2,pct:2},'T2':{dd:3,kk:3,pct:4},'T1':{dd:6,kk:6,pct:6},
+ 'Super Rare':{dd:8,kk:8,pct:8},'Ultra Rare':{dd:12,kk:24,pct:10},'Legendary':{dd:24,kk:48,pct:15},'Mythic':{dd:null,kk:null,pct:25}
 };
-const PAY={money:{name:'Más Gold',dd:.5,kk:.5,icon:'💰'},mixed:{name:'Equilibrada',dd:.75,kk:.375,icon:'⚖️'},diamond:{name:'Más DD',dd:1,kk:.25,icon:'💎'}};
 const tierAliases={'SR':'Super Rare','UR':'Ultra Rare'};
 const fmt=n=>Number(n).toLocaleString('es-MX',{maximumFractionDigits:2});
 const tierRows=()=> (D.tierList||[]).map(x=>({name:String(x['Pokémon']||'').trim(),tier:tierAliases[x.Tier]||x.Tier})).filter(x=>x.name&&STAR[x.tier]);
-function starCost(tier,from,to,pay){
- const cfg=STAR[tier],p=PAY[pay];let dd=0,kk=0,steps=[];
- // Para llegar a una Star objetivo hay que construir todo el árbol de material.
- // Ejemplo 0★→5★: 16 fusiones 0→1, 8 de 1→2, 4 de 2→3, 2 de 3→4 y 1 de 4→5.
- // Si ya tienes un Pokémon con Stars, su subárbol ya está pagado y se descuenta del total.
+function starCost(tier,from,to){
+ const cfg=STAR[tier],known=cfg.kk!==null;
+ let dd=known?0:null,kk=known?0:null,steps=[];
  for(let s=0;s<to;s++){
-   const fullTarget=Math.pow(2,to-s-1);
-   const alreadyBuilt=s<from?Math.pow(2,from-s-1):0;
-   const qty=fullTarget-alreadyBuilt;
-   if(qty<=0)continue;
-   const stepBase=cfg.base*(s+1);
-   const unitDd=Math.round(stepBase*p.dd);
-   const unitKk=stepBase*p.kk;
-   const subDd=unitDd*qty,subKk=unitKk*qty;
-   dd+=subDd;kk+=subKk;
-   steps.push({from:s,to:s+1,qty,unitDd,unitKk,dd:subDd,kk:subKk});
+  const qty=Math.pow(2,to-s-1)-(s<from?Math.pow(2,from-s-1):0);
+  if(qty<=0)continue;
+  const unitDd=known?cfg.dd*(s+1):null,unitKk=known?cfg.kk*(s+1):null;
+  const subDd=known?unitDd*qty:null,subKk=known?unitKk*qty:null;
+  if(known){dd+=subDd;kk+=subKk;}
+  steps.push({from:s,to:s+1,qty,unitDd,unitKk,dd:subDd,kk:subKk});
  }
- const pokes=Math.pow(2,to)-Math.pow(2,from);
- const fusions=steps.reduce((n,x)=>n+x.qty,0);
- return {dd,kk,steps,pokes,fusions};
+ return {dd,kk,known,steps,pokes:Math.pow(2,to)-Math.pow(2,from),fusions:steps.reduce((n,x)=>n+x.qty,0)};
 }
-function initStar(){const el=document.querySelector('#starCalculator');if(!el)return;const pokes=tierRows();el.innerHTML=`<div class="calcLayout"><section class="calcPanel"><div class="calcPanelHead"><span class="calcStep">1</span><div><h2>Configura la ascensión</h2><p>Busca un Pokémon o selecciona el tier directamente.</p></div></div><label class="calcField">Pokémon <input id="scPoke" list="scPokes" placeholder="Ej. Shiny Venusaur"><datalist id="scPokes">${pokes.map(x=>`<option value="${x.name}">${x.tier}</option>`).join('')}</datalist></label><label class="calcField">Tier <select id="scTier">${Object.keys(STAR).map(t=>`<option>${t}</option>`).join('')}</select></label><div class="calcTwo"><label class="calcField">Star actual <select id="scFrom">${[0,1,2,3,4].map(n=>`<option value="${n}">${n}★</option>`).join('')}</select></label><label class="calcField">Star objetivo <select id="scTo">${[1,2,3,4,5].map(n=>`<option value="${n}">${n}★</option>`).join('')}</select></label></div><div class="calcField"><span>Forma de pago</span><div class="payChoices">${Object.entries(PAY).map(([k,v])=>`<button type="button" data-pay="${k}" class="payChoice ${k==='mixed'?'active':''}"><span>${v.icon}</span><b>${v.name}</b><small>${k==='money'?'Menos DD / más Gold':k==='diamond'?'Más DD / menos Gold':'Balance entre ambos'}</small></button>`).join('')}</div></div></section><section class="calcPanel calcResult" id="scResult"></section></div><div class="calcReference"><h2>Referencia base por paso</h2><p>El costo de cada paso aumenta según la Star que vas a obtener. Las modalidades de pago se calculan a partir del DD base del tier.</p><div class="guideTable"><table><thead><tr><th>Tier</th><th>0→1★</th><th>1→2★</th><th>2→3★</th><th>3→4★</th><th>4→5★</th></tr></thead><tbody>${Object.entries(STAR).map(([t,c])=>`<tr><td><b>${t}</b></td>${[1,2,3,4,5].map(s=>`<td>${c.base*s} DD</td>`).join('')}</tr>`).join('')}</tbody></table></div></div>`;
-let pay='mixed';const poke=el.querySelector('#scPoke'),tier=el.querySelector('#scTier'),from=el.querySelector('#scFrom'),to=el.querySelector('#scTo');function syncPoke(){const hit=pokes.find(x=>x.name.toLowerCase()===poke.value.trim().toLowerCase());if(hit)tier.value=hit.tier;draw();}function draw(){let a=+from.value,b=+to.value;if(b<=a){b=Math.min(5,a+1);to.value=b;}const r=starCost(tier.value,a,b,pay),pct=STAR[tier.value].pct*(b-a);el.querySelector('#scResult').innerHTML=`<span class="eyebrow">Resumen</span><h2>${a}★ → ${b}★ · ${tier.value}</h2><div class="resultBig"><div><small>DD total</small><strong>💎 ${fmt(r.dd)}</strong></div><div><small>Gold total</small><strong>💰 $${fmt(r.kk)}kk</strong></div><div><small>Pokémon base adicionales</small><strong>◫ ${fmt(r.pokes)}</strong></div></div><div class="starSteps">${r.steps.map(x=>`<div><span>${x.from}★ → ${x.to}★ <small>× ${x.qty} fusión${x.qty===1?'':'es'}</small></span><b>${fmt(x.dd)} DD + $${fmt(x.kk)}kk</b><small>${x.qty} × (${fmt(x.unitDd)} DD + $${fmt(x.unitKk)}kk)</small></div>`).join('')}</div><div class="calcBonus"><span>Bono ganado en este tramo</span><b>+${pct}% de daño</b><small>${STAR[tier.value].pct}% por Star para ${tier.value}.</small></div><p class="calcNote"><b>${fmt(r.fusions)} fusiones en total.</b> Para subir una Star se necesitan 2 Pokémon de la misma Star. Por eso el costo incluye también las fusiones necesarias para preparar los Pokémon que se consumen. Ejemplo: 0★ → 5★ requiere 16, 8, 4, 2 y 1 fusiones por nivel. Esto incluye construir desde cero los Pokémon que se consumen en las Stars superiores.</p>`;}
-poke.addEventListener('change',syncPoke);poke.addEventListener('input',()=>{const hit=pokes.find(x=>x.name.toLowerCase()===poke.value.trim().toLowerCase());if(hit)tier.value=hit.tier;draw();});[tier,from,to].forEach(x=>x.addEventListener('change',draw));el.querySelectorAll('[data-pay]').forEach(b=>b.onclick=()=>{pay=b.dataset.pay;el.querySelectorAll('[data-pay]').forEach(x=>x.classList.toggle('active',x===b));draw();});draw();}
+function initStar(){
+ const el=document.querySelector('#starCalculator');if(!el)return;
+ const pokes=tierRows(),bi=(es,pt)=>`<span data-lang-only="es">${es}</span><span data-lang-only="pt-BR">${pt}</span>`;
+ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const pending=bi('Por confirmar','A confirmar');
+ el.setAttribute('data-no-i18n','');
+ el.innerHTML=`<div class="calcLayout"><section class="calcPanel"><div class="calcPanelHead"><div><h2>${bi('Configura la ascensión','Configure a ascensão')}</h2><p>${bi('Busca un Pokémon o selecciona el tier directamente.','Busque um Pokémon ou selecione o tier diretamente.')}</p></div></div><label class="calcField">Pokémon <input id="scPoke" list="scPokes" placeholder="Shiny Venusaur"><datalist id="scPokes">${pokes.map(x=>`<option value="${esc(x.name)}">${esc(x.tier)}</option>`).join('')}</datalist></label><label class="calcField">Tier <select id="scTier">${Object.keys(STAR).map(t=>`<option>${t}</option>`).join('')}</select></label><div class="calcTwo"><label class="calcField">${bi('Star actual','Star atual')} <select id="scFrom">${[0,1,2,3,4].map(n=>`<option value="${n}">${n}★</option>`).join('')}</select></label><label class="calcField">${bi('Star objetivo','Star desejada')} <select id="scTo">${[1,2,3,4,5].map(n=>`<option value="${n}">${n}★</option>`).join('')}</select></label></div><div class="callout"><b>${bi('Modalidad única de KK','Faixa única de KK')}</b><p>${bi('Desde el 22/12 ya no se elige modalidad. Los KK de Ultra Rare y Legendary se duplicaron.','Desde 22/12 não se escolhe mais a faixa. Os KK de Ultra Rare e Legendary dobraram.')}</p></div></section><section class="calcPanel calcResult" id="scResult"></section></div><div class="calcReference"><h2>${bi('Referencia estimada por fusión','Referência estimada por fusão')}</h2><p>${bi('Se conserva el componente DD de la antigua opción KK; verifica el precio final en el juego. El precio Mythic está pendiente de confirmación.','Mantém-se o componente DD da antiga opção KK; confira o preço final no jogo. O preço Mythic aguarda confirmação.')}</p><div class="guideTable"><table><thead><tr><th>Tier</th><th>0→1★</th><th>1→2★</th><th>2→3★</th><th>3→4★</th><th>4→5★</th></tr></thead><tbody>${Object.entries(STAR).map(([t,c])=>`<tr><td><b>${t}</b></td>${c.kk===null?`<td colspan="5">${pending}</td>`:[1,2,3,4,5].map(s=>`<td>${c.dd*s} DD + ${c.kk*s}kk</td>`).join('')}</tr>`).join('')}</tbody></table></div></div>`;
+ const poke=el.querySelector('#scPoke'),tier=el.querySelector('#scTier'),from=el.querySelector('#scFrom'),to=el.querySelector('#scTo');
+ function draw(){
+  let a=+from.value,b=+to.value;if(b<=a){b=Math.min(5,a+1);to.value=b;}
+  const r=starCost(tier.value,a,b),pct=STAR[tier.value].pct*(b-a);
+  el.querySelector('#scResult').innerHTML=`<h2>${a}★ → ${b}★ · ${tier.value}</h2><div class="resultBig"><div><small>DD ${bi('estimados','estimados')}</small><strong>${r.known?fmt(r.dd):pending}</strong></div><div><small>Gold ${bi('estimado','estimado')}</small><strong>${r.known?fmt(r.kk)+'kk':pending}</strong></div><div><small>${bi('Pokémon base adicionales','Pokémon base adicionais')}</small><strong>${fmt(r.pokes)}</strong></div></div><div class="starSteps">${r.steps.map(x=>`<div><span>${x.from}★ → ${x.to}★ <small>× ${x.qty}</small></span><b>${r.known?fmt(x.dd)+' DD + '+fmt(x.kk)+'kk':pending}</b>${r.known?`<small>${x.qty} × (${fmt(x.unitDd)} DD + ${fmt(x.unitKk)}kk)</small>`:''}</div>`).join('')}</div><div class="calcBonus"><span>${bi('Bono ganado en este tramo','Bônus obtido nesta etapa')}</span><b>+${pct}% ${bi('de daño','de dano')}</b></div><p class="calcNote"><b>${fmt(r.fusions)} ${bi('fusiones totales','fusões totais')}.</b> ${bi('Incluye todas las fusiones necesarias para preparar el material. Desde T1 puedes usar especies distintas del mismo tier y la misma Star. Los Mega solo usan Mega compatibles; los Pokémon normales no sirven para ascender Shinies. T2 y T3 conservan el requisito de misma especie.','Inclui todas as fusões necessárias para preparar o material. A partir de T1, pode usar espécies diferentes do mesmo tier e da mesma Star. Megas só usam Megas compatíveis; Pokémon normais não servem para estrelar Shinies. T2 e T3 mantêm o requisito de mesma espécie.')}</p><p class="calcNote"><a href="sistema-star.html">${bi('Ver reglas y costos','Ver regras e custos')} →</a></p>`;
+ }
+ function syncPoke(){const hit=pokes.find(x=>x.name.toLowerCase()===poke.value.trim().toLowerCase());if(hit)tier.value=hit.tier;draw();}
+ poke.addEventListener('input',syncPoke);poke.addEventListener('change',syncPoke);[tier,from,to].forEach(x=>x.addEventListener('change',draw));draw();
+}
 const DMG={
  'DPS Finalizador':{'T3':40000,'T2':50000},
  'DPS HardCC':{'T3':35000,'T2':45000,'T1':54000,'Super Rare':60000,'Ultra Rare':70000,'Legendary':80000,'Mythic':90000},

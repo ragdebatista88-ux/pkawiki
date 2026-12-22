@@ -37,9 +37,9 @@
       '<div class="gen-recommend"><span class="gen-label">'+bi(multi?['Tipos eficaces contra ambos','Tipos eficazes contra ambos']:['Tipos eficaces para atacar','Tipos eficazes para atacar'])+'</span><div class="gen-types">'+badges(d.recommended)+'</div></div>'+
       '<dl class="gen-details">'+[
         [['Modalidad','Modalidade'],['Solo','Solo']],
-        [['Entrada','Entrada'],d.entry || pending],
+        [['Entrada','Entrada'],d.entry || ['Cerca de su hábitat natural; punto exacto pendiente','Perto do habitat natural; ponto exato pendente']],
         [['Nivel mínimo','Nível mínimo'],d.level || pending],
-        [['Recompensas','Recompensas'],d.rewards || pending]
+        [['Recompensas','Recompensas'],d.rewards || ['Genesis Tokens; loot específico por confirmar','Genesis Tokens; loot específico a confirmar']]
       ].map(([label,value])=>'<div><dt>'+bi(label)+'</dt><dd>'+bi(value)+'</dd></div>').join('')+
       '</dl></article>';
   }).join('');

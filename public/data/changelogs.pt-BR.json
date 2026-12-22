@@ -1,5 +1,63 @@
 [
   {
+    "fecha": "22 de dezembro de 2026",
+    "secciones": [
+      {
+        "titulo": "Instituto Genesis",
+        "cambios": [
+          "Disponível após a manutenção das 04:00 (GMT−3). Para iniciar a quest e liberar as batalhas, é necessário concluir a quest da Moomoo Farm. É altamente recomendado levar Moomoo Milks no personagem.",
+          "Não será possível utilizar qualquer Pokémon. É necessário adquirir o TM Collection DPS dos elementos dos Pokémon T2/T3 disponíveis (dano contínuo focado em boss battles). No lançamento, haverá um Pokémon disponível de cada elemento.",
+          "Com um TM DPS de Pokémon T2/T3 é possível começar na dificuldade Fácil. Nela poderão cair TMs, helds, tokens, cosméticos e outros utilitários, incluindo o novo TM Burst.",
+          "TM Burst: permite aproveitar outro elemento de Pokémon de duplo elemento, como Shiny Lucario (Legendary) com golpes Steel em vez de Fight, Shiny Gyarados Flying e Shiny Gengar Poison. Disponível apenas para Pokémon de Tier 1 ou superior.",
+          "Cada boss derrotado fornece Genesis Tokens, sistema anti-RNG: itens de progressão podem cair ou ser adquiridos com tokens. Cosméticos continuam exclusivos de drops aleatórios.",
+          "O Instituto fica ao norte de Fallarbor Town, em Hoenn. Após iniciar a quest, localize os bosses perto do habitat natural de seus semelhantes. A entrada usa a mesma marcação do Shiny Giant Jynx no Trade Center."
+        ]
+      },
+      {
+        "titulo": "Star Ascension",
+        "cambios": [
+          "Agora há uma única faixa de pagamento, equivalente à antiga opção de KK's.",
+          "O custo em KK dos tiers Ultra Rare e Legendary foi dobrado.",
+          "A partir do Tier 1, é possível usar Pokémon de espécies diferentes do mesmo tier, sem precisar de dois iguais.",
+          "Pokémon Mega só podem estrelar com outros Megas. Não é possível usar Pokémon normais como material para Shinies Tier 1 (por exemplo, Torterra não serve para Shiny Blastoise)."
+        ]
+      },
+      {
+        "titulo": "Vitality System",
+        "cambios": [
+          "Hunts Primais consomem a vitalidade de todos os Pokémon da equipe. Ao chegar a 0, eles sofrem redução de força.",
+          "Um botão na barra superior permite consultar e gerenciar a vitalidade. O preço depende do tier e aumenta com as estrelas, com limite de 100k por Pokémon, independentemente do tier ou das estrelas."
+        ]
+      },
+      {
+        "titulo": "Alterações gerais",
+        "cambios": [
+          "O drop de Sealeds de Pokémon de duplo elemento agora usa uma única chance, igual à de Pokémon de elemento único. Após definir o drop, o sistema escolhe o elemento. Antes eram duas chances com metade da probabilidade cada.",
+          "Os Dummies do Training Room só permitem selecionar Pokémon acessíveis no jogo.",
+          "Remakes de Koffing e Weezing e suas versões Shiny.",
+          "Weezing e Shiny Weezing agora possuem Fly."
+        ]
+      },
+      {
+        "titulo": "Alterações de mapa",
+        "cambios": [
+          "A hunt Primal de Dragonite foi completamente refeita."
+        ]
+      },
+      {
+        "titulo": "Correções de bugs",
+        "cambios": [
+          "Corrigido um erro que impedia abrir a Punching Bag do Salgueiro.",
+          "Corrigido o arredondamento incorreto para baixo de chances de evasão, crítico e similares em determinadas situações (ex. 22,9%, 22,6%).",
+          "Corrigido um erro que permitia à mesma conta adquirir uma segunda casa.",
+          "Corrigido o cálculo de HP da Vital Berry.",
+          "Corrigida a descrição da Swift Berry.",
+          "Corrigida a aplicação duplicada do bônus da Guard Berry e do treino de Defesa no Pokémon."
+        ]
+      }
+    ]
+  },
+  {
     "fecha": "15 de dezembro de 2026",
     "secciones": [
       {

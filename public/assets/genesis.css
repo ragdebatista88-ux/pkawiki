@@ -80,3 +80,36 @@
 .gen-position{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:800}
 @media(max-width:760px){.gen-grid{grid-template-columns:1fr}.gen-movement{grid-template-columns:1fr;gap:12px}.gen-schedule{grid-template-columns:1fr 1fr}.gen-schedule>div:last-child{grid-column:1/-1}.gen-modal-body{display:block}.gen-move-list{flex-direction:row;overflow-x:auto;overscroll-behavior-x:contain;border-right:0;border-bottom:1px solid var(--line);padding:8px;align-items:center}.gen-move-list button,.gen-list-phase{flex:none;white-space:nowrap}.gen-display{padding:13px}.gen-modal-header{padding:12px 14px}.gen-modal-footer{padding:9px}.gen-stage{max-height:38vh}.gen-stage img{max-height:38vh}}
 @media(max-width:420px){.gen-card{padding:13px}.gen-boss{grid-template-columns:minmax(85px,40%) minmax(0,1fr);gap:9px}.gen-portrait{height:125px}.gen-boss-grid--dual .gen-portrait{height:115px}.gen-boss-grid--dual .gen-btn{font-size:.78rem;padding:7px 6px}.gen-card-header h3{font-size:1.18rem}.gen-btn{font-size:.83rem}.gen-details>div{padding:8px}.gen-modal{width:calc(100% - 12px);max-height:calc(100dvh - 12px)}}
+
+/* Guía de inicio: capturas originales del recorrido y el Compendium. */
+.gen-section-nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 4px}.gen-section-nav a{display:inline-flex;align-items:center;padding:9px 13px;border-radius:9px;border:1px solid var(--line);background:var(--panel);color:var(--text);text-decoration:none;font-weight:650;font-size:.89rem}.gen-section-nav a:hover{border-color:var(--accent);color:var(--accent)}
+.gen-start-guide{margin-bottom:30px;scroll-margin-top:100px}.gen-guide-prerequisite{padding:13px 16px;border:1px solid var(--line);border-left:3px solid var(--accent);background:var(--panel);border-radius:10px;margin:12px 0 16px}.gen-guide-prerequisite a{font-weight:700}
+.gen-guide-step,.gen-compendium-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);align-items:center;gap:20px;margin:0 0 16px;scroll-margin-top:100px}.gen-guide-instructions{min-width:0}.gen-guide-instructions p{margin:12px 0;line-height:1.6;color:var(--muted)}.gen-guide-instructions strong{color:var(--text)}.gen-step-heading{display:flex;align-items:center;gap:10px}.gen-step-heading h3{margin:0;font-size:1.24rem;line-height:1.3}.gen-step-number{display:grid;place-items:center;flex:0 0 30px;width:30px;height:30px;border-radius:9px;background:var(--panel2);border:1px solid var(--line);color:var(--accent);font-weight:800;font-variant-numeric:tabular-nums}
+.gen-guide-figure{margin:0;min-width:0}.gen-guide-figure a{display:block;border:1px solid var(--line);border-radius:11px;background:#07101a;overflow:hidden}.gen-guide-figure a:hover{border-color:var(--accent)}.gen-guide-figure img{display:block;width:100%;height:auto;max-height:470px;object-fit:contain}.gen-guide-figure figcaption{font-size:.82rem;color:var(--muted);margin:8px 0 0;line-height:1.4}.gen-item-inline{display:flex;align-items:center;gap:13px;padding:12px 14px;background:var(--panel2);border:1px solid var(--line);border-radius:11px}.gen-item-inline img{width:37px;height:40px;object-fit:contain;image-rendering:pixelated;flex:none}.gen-item-inline p{margin:3px 0 0;font-size:.9rem}
+.gen-compendium-checks{margin:12px 0;padding:0;list-style:none;display:grid;gap:7px}.gen-compendium-checks li{padding:10px 12px;background:var(--panel2);border-left:3px solid var(--accent);border-radius:7px;color:var(--text);font-size:.93rem}
+.gen-shop-table{overflow-x:auto;border:1px solid var(--line);border-radius:10px}.gen-shop-table table{border-collapse:collapse;width:100%;min-width:0}.gen-shop-table thead{background:var(--panel2)}.gen-shop-table th,.gen-shop-table td{text-align:left;padding:10px 13px;border-bottom:1px solid var(--line)}.gen-shop-table tr:last-child td{border-bottom:0}.gen-shop-table th:last-child,.gen-shop-table td:last-child{text-align:right;white-space:nowrap}.gen-shop-table td b{color:var(--accent)}
+@media(max-width:760px){.gen-guide-step,.gen-compendium-card{grid-template-columns:1fr;gap:15px}.gen-guide-figure img{max-height:none}.gen-guide-instructions p{margin:8px 0}.gen-start-guide{margin-bottom:24px}.gen-section-nav a{font-size:.82rem;padding:8px 10px}}
+.gen-guide-modal .gen-display{overflow:auto}.gen-guide-stage{max-height:68dvh}.gen-guide-stage img{max-height:68dvh}.gen-guide-stage.gen-zoomed img{max-height:none}.gen-guide-modal .gen-description{margin-bottom:5px}.gen-guide-modal .gen-figure-tools{margin-bottom:0}
+
+/* Dificultades y ubicaciones de las dungeons. */
+.gen-difficulty-section{scroll-margin-top:100px;margin:0 0 28px}
+.gen-difficulty-table{overflow:auto;border:1px solid var(--line);border-radius:10px}
+.gen-difficulty-table table{width:100%;min-width:540px;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.gen-difficulty-table th,.gen-difficulty-table td{padding:11px 13px;text-align:center;border-bottom:1px solid var(--line)}
+.gen-difficulty-table th:first-child,.gen-difficulty-table td:nth-child(2){text-align:left}
+.gen-difficulty-table thead{background:var(--panel2);color:var(--text)}
+.gen-difficulty-table tbody tr:last-child>*{border-bottom:0}
+.gen-difficulty-tag{display:inline-block;border-radius:7px;border:1px solid currentColor;padding:4px 9px;font-weight:750;white-space:nowrap}
+.gen-difficulty-facil{background:#4cbb781f;color:var(--text);border-color:#4cbb78}
+.gen-difficulty-medio{background:#47a7f01f;color:var(--text);border-color:#47a7f0}
+.gen-difficulty-dificil{background:#e9ac4822;color:var(--text);border-color:#e9ac48}
+.gen-difficulty-extremo{background:#e5728b22;color:var(--text);border-color:#e5728b}
+.gen-difficulty-note{color:var(--muted);font-size:.91rem;line-height:1.6;margin:13px 0 16px}
+.gen-reward-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.gen-reward-gallery img{max-height:none}
+.gen-location-figure{margin-top:14px}
+.gen-location-figure img{height:230px;max-height:none;object-fit:contain}
+.gen-location-figure figcaption{line-height:1.55}
+.gen-location-figure figcaption strong{color:var(--text)}
+.gen-map-hint{display:block;color:var(--accent);font-weight:650;margin-top:4px}
+@media(max-width:760px){.gen-reward-gallery{grid-template-columns:1fr}.gen-location-figure img{height:auto;max-height:340px}.gen-difficulty-table th,.gen-difficulty-table td{padding:9px 10px}}

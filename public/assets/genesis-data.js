@@ -2,7 +2,11 @@
    Cada jefe mantiene su propia imagen, tipos y lista de mecánicas ES/PT-BR. */
 window.PKA_GENESIS = [
   {
-    id: 'raticate', name: 'Raticate', recommended: ['fighting'],
+    id: 'raticate',
+    entry: ["Alcantarillas de Saffron City (Kanto)", "Esgotos de Saffron City (Kanto)"],
+    route: ["Dentro de las alcantarillas, sigue el camino marcado hacia el sureste.", "Dentro dos esgotos, siga o caminho marcado em direção ao sudeste."],
+    map: {"image": "locations/raticate.webp", "width": 691, "height": 525},
+    name: 'Raticate', recommended: ['fighting'],
     summary: ['Combate con dos fases. En la primera utiliza su bastón y ataques de área; al alcanzar cierta vida se transforma.', 'Combate com duas fases. Na primeira utiliza seu cajado e ataques em área; ao atingir certa quantidade de vida, transforma-se.'],
     bosses: [{
       name: 'Raticate', types: ['normal'], image: 'raticate.webp',
@@ -18,7 +22,11 @@ window.PKA_GENESIS = [
     }]
   },
   {
-    id:'sudowoodo', name:'Sudowoodo', recommended:['water','grass','fighting','ground','steel'],
+    id:'sudowoodo',
+    entry: ["Suroeste de Ecruteak City (Johto)", "Sudoeste de Ecruteak City (Johto)"],
+    route: ["Sal por el sur de la ciudad y continúa hacia el oeste, siguiendo el camino marcado.", "Saia pelo sul da cidade e continue para oeste, seguindo o caminho marcado."],
+    map: {"image": "locations/sudowoodo.webp", "width": 631, "height": 469},
+    name:'Sudowoodo', recommended:['water','grass','fighting','ground','steel'],
     summary:['Ataques de roca en diferentes áreas y desplazamientos en línea recta.', 'Ataques de pedra em diferentes áreas e deslocamentos em linha reta.'],
     bosses:[{name:'Sudowoodo', types:['rock'], image:'sudowoodo.webp', moves:[
       {name:'Rock Wrecker', image:'sudowoodo-rock-wrecker.webp', desc:['Ataque de área alrededor del jefe y en diferentes puntos del mapa.','Ataque em área ao redor do boss e em diferentes pontos do mapa.'], tip:['Busca una zona libre de marcas, lejos de las áreas de impacto.','Procure uma zona livre de marcações, longe das áreas de impacto.']},
@@ -27,7 +35,11 @@ window.PKA_GENESIS = [
     ]}]
   },
   {
-    id:'trapinch', name:'Trapinch', recommended:['water','grass','ice'],
+    id:'trapinch',
+    entry: ["Sureste de Fallarbor Town (Hoenn)", "Sudeste de Fallarbor Town (Hoenn)"],
+    route: ["Sal de la ciudad hacia el sureste y sigue la ruta marcada hasta la entrada.", "Saia da cidade em direção ao sudeste e siga a rota marcada até a entrada."],
+    map: {"image": "locations/trapinch.webp", "width": 419, "height": 306},
+    name:'Trapinch', recommended:['water','grass','ice'],
     summary:['Combate en arena con ataques que aparecen bajo el suelo, daño frontal y áreas grandes.', 'Combate na areia com ataques que surgem do chão, dano frontal e grandes áreas.'],
     bosses:[{name:'Trapinch', types:['ground'], image:'trapinch.webp', moves:[
       {name:'Trapinch Outbreak', image:'trapinch-outbreak.webp', desc:['Salen Trapinch de la arena en distintas áreas marcadas del mapa.','Trapinch saem da areia em diferentes áreas marcadas do mapa.'], tip:['Evita las zonas donde aparecerán los Trapinch.','Evite as zonas onde os Trapinch aparecerão.']},
@@ -37,7 +49,11 @@ window.PKA_GENESIS = [
     ]}]
   },
   {
-    id:'politoed', name:'Politoed', recommended:['electric','grass'],
+    id:'politoed',
+    entry: ["Isla al noroeste de Ecruteak City (Johto)", "Ilha a noroeste de Ecruteak City (Johto)"],
+    route: ["Sal hacia el norte de Ecruteak City y cruza el agua siguiendo la ruta marcada hasta la isla.", "Saia pelo norte de Ecruteak City e atravesse a água seguindo a rota marcada até a ilha."],
+    map: {"image": "locations/politoed.webp", "width": 541, "height": 560},
+    name:'Politoed', recommended:['electric','grass'],
     summary:['El jefe utiliza ataques de sus preevoluciones, además de desplazamientos y ataques de agua.', 'O boss utiliza ataques de suas pré-evoluções, além de deslocamentos e ataques de água.'],
     bosses:[{name:'Politoed', types:['water'], image:'politoed.webp', moves:[
       {name:['Ataque de Poliwag','Ataque de Poliwag'], pending:true, image:'politoed-poliwag.webp', desc:['Ataque de Poliwag en línea frontal.','Ataque de Poliwag em linha frontal.'], tip:['Desplázate fuera de la línea frontal.','Desloque-se para fora da linha frontal.']},
@@ -47,7 +63,11 @@ window.PKA_GENESIS = [
     ]}]
   },
   {
-    id:'sharpedo-octillery', name:'Sharpedo + Octillery', recommended:['electric','grass'],
+    id:'sharpedo-octillery',
+    entry: ["Norte de Mahogany City (Johto)", "Norte de Mahogany City (Johto)"],
+    route: ["Sal por el norte de Mahogany City y sigue el camino marcado hasta la entrada de la dungeon compartida.", "Saia pelo norte de Mahogany City e siga o caminho marcado até a entrada da dungeon compartilhada."],
+    map: {"image": "locations/sharpedo-octillery.webp", "width": 496, "height": 620},
+    name:'Sharpedo + Octillery', recommended:['electric','grass'],
     summary:['Dos jefes en una misma dungeon. Sharpedo se mueve por la arena; Octillery permanece fijo. Los tipos Eléctrico y Planta son efectivos contra ambos.', 'Dois bosses na mesma dungeon. Sharpedo se movimenta pela arena; Octillery permanece fixo. Os tipos Elétrico e Planta são eficazes contra ambos.'],
     bosses:[
       {name:'Sharpedo', types:['water','dark'], image:'sharpedo.webp', note:['Se mueve por la arena.', 'Movimenta-se pela arena.'], moves:[

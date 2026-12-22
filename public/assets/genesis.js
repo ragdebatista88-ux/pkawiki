@@ -17,9 +17,13 @@
     flying:['Volador','Voador'],psychic:['Psíquico','Psíquico'],bug:['Bicho','Inseto'],ghost:['Fantasma','Fantasma'],
     dragon:['Dragón','Dragão'],fairy:['Hada','Fada']
   };
-  const asset = name => 'assets/genesis/'+encodeURIComponent(name);
+  const asset = name => 'assets/genesis/'+String(name).split('/').map(encodeURIComponent).join('/');
   const badges = values => values.map(t => '<span class="gen-type typeBadge type-'+escape(t)+'">'+bi(types[t] || t)+'</span>').join('');
   const pending = ['Por confirmar','A confirmar'];
+  const locationFigure = d => d.map ? '<figure class="gen-guide-figure gen-location-figure">'+
+    '<a href="'+asset(d.map.image)+'" target="_blank" rel="noopener"><img src="'+asset(d.map.image)+'" width="'+escape(d.map.width)+'" height="'+escape(d.map.height)+'" loading="lazy" decoding="async" alt="'+escape('Mapa — '+d.name)+'"></a>'+
+    '<figcaption><strong>'+bi(['Cómo llegar','Como chegar'])+'</strong> '+bi(d.route)+' <span class="gen-map-hint">'+bi(['Pulsa el mapa para ampliarlo.','Clique no mapa para ampliá-lo.'])+'</span></figcaption></figure>' : '';
+
   root.innerHTML = dungeons.map(d => {
     const multi = d.bosses.length > 1;
     return '<article class="gen-card" id="gen-'+escape(d.id)+'" aria-labelledby="gen-title-'+escape(d.id)+'">'+
@@ -38,10 +42,10 @@
       '<dl class="gen-details">'+[
         [['Modalidad','Modalidade'],['Solo','Solo']],
         [['Entrada','Entrada'],d.entry || ['Cerca de su hábitat natural; punto exacto pendiente','Perto do habitat natural; ponto exato pendente']],
-        [['Nivel mínimo','Nível mínimo'],d.level || pending],
-        [['Recompensas','Recompensas'],d.rewards || ['Genesis Tokens; loot específico por confirmar','Genesis Tokens; loot específico a confirmar']]
+        [['Tier mínimo','Tier mínimo'],d.level || ['T2/T3 a UR según dificultad','T2/T3 a UR conforme a dificuldade']],
+        [['Recompensas','Recompensas'],d.rewards || ['Genesis Tokens y drops según dificultad','Genesis Tokens e drops conforme a dificuldade']]
       ].map(([label,value])=>'<div><dt>'+bi(label)+'</dt><dd>'+bi(value)+'</dd></div>').join('')+
-      '</dl></article>';
+      '</dl>'+locationFigure(d)+'</article>';
   }).join('');
   document.getElementById('genesis-count').textContent = dungeons.length;
 
@@ -133,5 +137,48 @@
   document.addEventListener('pka:languagechange',()=>{
     if (modal.open && boss) image.alt=boss.name+' — '+local(boss.moves[index].name);
     close.setAttribute('aria-label',isPT()?'Fechar':'Cerrar');
+  });
+})();
+
+/* Visor compartido de mapas y capturas de Genesis, independiente del modal de ataques. */
+(() => {
+  const guide=document.querySelector('.genesis-main');
+  const modal=document.getElementById('genesis-guide-modal');
+  if(!guide||!modal||typeof modal.showModal!=='function')return;
+  const image=document.getElementById('gen-guide-modal-img');
+  const caption=document.getElementById('gen-guide-modal-caption');
+  const stage=document.getElementById('gen-guide-stage');
+  const close=document.getElementById('gen-guide-close');
+  const zoom=document.getElementById('gen-guide-zoom');
+  let lastFocus=null;
+  function setZoom(value){
+    stage.classList.toggle('gen-zoomed',value);
+    zoom.setAttribute('aria-pressed',String(value));
+    zoom.innerHTML=value?'<span data-lang-only="es">Ajustar imagen</span><span data-lang-only="pt-BR">Ajustar imagem</span>':'<span data-lang-only="es">Ampliar imagen</span><span data-lang-only="pt-BR">Ampliar imagem</span>';
+    stage.scrollTop=0;
+    stage.scrollLeft=0;
+  }
+  guide.addEventListener('click',e=>{
+    const link=e.target.closest('.gen-guide-figure a');
+    if(!link||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+    e.preventDefault();
+    const fig=link.closest('figure');
+    const img=link.querySelector('img');
+    lastFocus=link;
+    image.src=link.href;
+    image.alt=img.alt;
+    caption.innerHTML=fig.querySelector('figcaption').innerHTML;
+    setZoom(false);
+    modal.showModal();
+    document.body.classList.add('gen-modal-open');
+    close.focus();
+  });
+  close.addEventListener('click',()=>modal.close());
+  zoom.addEventListener('click',()=>setZoom(zoom.getAttribute('aria-pressed')!=='true'));
+  modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
+  modal.addEventListener('close',()=>{
+    document.body.classList.remove('gen-modal-open');
+    image.removeAttribute('src');
+    lastFocus?.focus();
   });
 })();

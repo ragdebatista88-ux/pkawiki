@@ -38,6 +38,8 @@
       bi(multi?['Ataques de '+b.name,'Ataques de '+b.name]:['Ver ataques','Ver ataques'])+
       ' <span class="gen-move-count">'+b.moves.filter(m=>!m.mechanic).length+'</span></button></div></div>').join('')+
       '</div><p class="gen-summary">'+bi(d.summary)+'</p>'+
+      (d.suggestedPokemon?'<div class="gen-suggested"><img src="'+escape(d.suggestedPokemon.icon)+'" alt="" width="40" height="40" loading="lazy" decoding="async"><div><span class="gen-label">'+bi(['Pokémon recomendado','Pokémon recomendado'])+'</span><strong>'+escape(d.suggestedPokemon.name)+'</strong></div>'+badges([d.suggestedPokemon.type])+'</div>':'')+
+      (d.strategy?'<p class="gen-strategy"><strong>'+bi(['Estrategia: ','Estratégia: '])+'</strong>'+bi(d.strategy)+'</p>':'')+
       '<div class="gen-recommend"><span class="gen-label">'+bi(multi?['Tipos eficaces contra ambos','Tipos eficazes contra ambos']:['Tipos eficaces para atacar','Tipos eficazes para atacar'])+'</span><div class="gen-types">'+badges(d.recommended)+'</div></div>'+
       '<dl class="gen-details">'+[
         [['Modalidad','Modalidade'],['Solo','Solo']],
@@ -81,7 +83,7 @@
     image.src = asset(m.image);
     image.alt = boss.name+' — '+local(m.name);
     tip.hidden = !m.tip;
-    tip.innerHTML = m.tip ? '<strong>'+bi(['Cómo esquivarlo: ','Como desviar: '])+'</strong>'+bi(m.tip) : '';
+    tip.innerHTML = m.tip ? '<strong>'+bi(m.mechanic?['Cómo superarla: ','Como superar: ']:['Cómo esquivarlo: ','Como desviar: '])+'</strong>'+bi(m.tip) : '';
     count.textContent = (i+1)+' / '+boss.moves.length;
     prev.disabled = i===0;
     next.disabled = i===boss.moves.length-1;

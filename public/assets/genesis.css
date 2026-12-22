@@ -113,3 +113,10 @@
 .gen-location-figure figcaption strong{color:var(--text)}
 .gen-map-hint{display:block;color:var(--accent);font-weight:650;margin-top:4px}
 @media(max-width:760px){.gen-reward-gallery{grid-template-columns:1fr}.gen-location-figure img{height:auto;max-height:340px}.gen-difficulty-table th,.gen-difficulty-table td{padding:9px 10px}}
+
+/* Recomendaciones de combate de la comunidad. */
+.gen-suggested{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel2);flex-wrap:wrap;margin:0 0 12px}
+.gen-suggested img{width:40px;height:40px;object-fit:contain;image-rendering:pixelated;flex:none}
+.gen-suggested>div{display:flex;flex-direction:column;gap:2px;flex:1;min-width:120px}
+.gen-suggested strong{color:var(--text)}
+.gen-strategy{font-size:.91rem;line-height:1.55;color:var(--text);padding:10px 12px;margin:0 0 12px;background:var(--panel2);border-left:3px solid var(--accent);border-radius:7px}
